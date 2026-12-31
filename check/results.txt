@@ -1,0 +1,18 @@
+Output of our run on 31 December 2026 (Lean 4.36.0, Mathlib v4.36.0). Warnings of the style checker ("linter") are left out.
+
+$ ./check/run.sh --no-cache-get
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built SubspaceSelections (9.5s)
+warning: SubspaceSelections.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SubspaceSelections.lean:763:0: 'exists_space_all_subspaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SubspaceSelections.lean:764:0: 'question_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SubspaceSelections.lean:765:0: 'question_10_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SubspaceSelections.lean:1346:0: 'question_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran SubspaceSelections:irArts
+warning: SubspaceSelections.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 8765 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt

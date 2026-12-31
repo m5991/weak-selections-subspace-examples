@@ -1,0 +1,31 @@
+{
+  "export_file_path": "check/export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "IsSelection",
+    "finiteFamily",
+    "WeakSelectionsExtend",
+    "CountablyTight",
+    "Scattered",
+    "UltrafilterSpace.topology",
+    "CylinderSpace.Pt",
+    "CylinderSpace.cyl",
+    "exists_space_all_subspaces",
+    "question_9",
+    "question_10_19",
+    "question_8",
+    "UltrafilterSpace.weakSelectionsExtend",
+    "CylinderSpace.weakSelectionsExtend"
+  ],
+  "pp_output_path": "check/nanoda_statements.txt",
+  "pp_to_stdout": false,
+  "print_success_message": true
+}
